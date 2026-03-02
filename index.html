@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Urban Cafe — Where gravity meets flavor. A futuristic, high-energy cafe experience with bold coffee, food, and vibes that defy the ordinary.">
+    <title>Urban Cafe — Defy The Ordinary</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== CUSTOM CURSOR ========== -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ========== PRELOADER ========== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">URBAN</div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+            <div class="preloader-text">LOADING EXPERIENCE...</div>
+        </div>
+    </div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="nav-logo-icon">◆</span>
+                <span class="nav-logo-text">URBAN<span class="accent">CAFE</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#menu" class="nav-link" data-section="menu">Menu</a></li>
+                <li><a href="#antigravity" class="nav-link" data-section="antigravity">Experience</a></li>
+                <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#menu" class="nav-cta">ORDER NOW</a>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-effects">
+            <div class="hero-gradient-orb hero-orb-1"></div>
+            <div class="hero-gradient-orb hero-orb-2"></div>
+            <div class="hero-gradient-orb hero-orb-3"></div>
+            <canvas class="hero-particles" id="heroParticles"></canvas>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                <span>EST. 2024 — FUTURISTIC CAFÉ EXPERIENCE</span>
+            </div>
+
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                <span class="title-line">DEFY</span>
+                <span class="title-line title-outline">THE</span>
+                <span class="title-line title-accent">ORDINARY</span>
+            </h1>
+
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                Where gravity meets flavor. Bold coffee, bolder vibes.<br>
+                Welcome to the future of café culture.
+            </p>
+
+            <div class="hero-actions" data-animate="fade-up" data-delay="300">
+                <a href="#menu" class="btn btn-primary">
+                    <span>EXPLORE MENU</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-ghost">
+                    <span>OUR STORY</span>
+                </a>
+            </div>
+
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Menu Items</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="15">0</span><span class="stat-plus">K+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="4">0</span><span class="stat-plus">.9★</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">// 001 — ABOUT</span>
+                <h2 class="section-title">THE STORY<br><span class="accent">BEHIND THE CHAOS</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-content" data-animate="fade-right">
+                    <p class="about-lead">
+                        Urban Cafe was born from a <strong>rebellious idea</strong>: What if coffee wasn't just a drink, but an experience that defied everything ordinary?
+                    </p>
+                    <p class="about-text">
+                        Inspired by the concept of antigravity — where the rules of physics bend and the impossible becomes possible — we created a space where bold flavors, futuristic design, and raw energy collide. Every cup we serve is a statement. Every dish, a work of art.
+                    </p>
+                    <p class="about-text">
+                        We don't do ordinary. We don't do safe. We create experiences that linger in your memory long after the last sip. This isn't just a café — it's a movement.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">⚡</div>
+                            <div>
+                                <h4>Bold Flavors</h4>
+                                <p>Handcrafted recipes pushing boundaries</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">🔮</div>
+                            <div>
+                                <h4>Futuristic Vibes</h4>
+                                <p>Immersive design meets raw energy</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">🚀</div>
+                            <div>
+                                <h4>Zero Limits</h4>
+                                <p>Innovation in every single detail</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual" data-animate="fade-left">
+                    <div class="about-image-wrapper">
+                        <img src="images/hero-bg.png" alt="Urban Cafe interior with futuristic neon lighting" class="about-image" loading="lazy">
+                        <div class="about-image-overlay"></div>
+                        <div class="about-float-badge">
+                            <span class="float-badge-number">∞</span>
+                            <span class="float-badge-text">POSSIBILITIES</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MENU SECTION ========== -->
+    <section class="menu" id="menu">
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">// 002 — MENU</span>
+                <h2 class="section-title">FUEL YOUR<br><span class="accent">REBELLION</span></h2>
+                <p class="section-desc">Flavors that break the rules. Each creation is engineered for maximum impact.</p>
+            </div>
+
+            <!-- Menu Category Filters -->
+            <div class="menu-filters" data-animate="fade-up" data-delay="100">
+                <button class="filter-btn active" data-filter="all">ALL</button>
+                <button class="filter-btn" data-filter="coffee">COFFEE</button>
+                <button class="filter-btn" data-filter="food">FOOD</button>
+                <button class="filter-btn" data-filter="drinks">DRINKS</button>
+                <button class="filter-btn" data-filter="desserts">DESSERTS</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- Coffee Items -->
+                <div class="menu-card" data-category="coffee" data-animate="fade-up" data-delay="100">
+                    <div class="menu-card-image">
+                        <img src="images/menu-coffee.png" alt="Gravity Defier Espresso" loading="lazy">
+                        <div class="menu-card-badge">BESTSELLER</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Gravity Defier</h3>
+                            <span class="menu-price">₹249</span>
+                        </div>
+                        <p>Triple-shot espresso with dark chocolate and a hint of smoked vanilla. Not for the faint-hearted.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Espresso</span>
+                            <span class="tag">Bold</span>
+                            <span class="tag">Signature</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee" data-animate="fade-up" data-delay="150">
+                    <div class="menu-card-image">
+                        <img src="images/menu-coffee.png" alt="Neon Nitro Cold Brew" loading="lazy">
+                        <div class="menu-card-badge hot">NEW</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Neon Nitro</h3>
+                            <span class="menu-price">₹299</span>
+                        </div>
+                        <p>Nitrogen-infused cold brew with cascading micro-bubbles and a velvety caramel wave.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Cold Brew</span>
+                            <span class="tag">Nitro</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="coffee" data-animate="fade-up" data-delay="200">
+                    <div class="menu-card-image">
+                        <img src="images/menu-coffee.png" alt="Cyber Cappuccino" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Cyber Cappuccino</h3>
+                            <span class="menu-price">₹219</span>
+                        </div>
+                        <p>Creamy perfection with our signature lavender-infused foam art. Smooth, rich, unforgettable.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Cappuccino</span>
+                            <span class="tag">Lavender</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Items -->
+                <div class="menu-card" data-category="food" data-animate="fade-up" data-delay="100">
+                    <div class="menu-card-image">
+                        <img src="images/menu-food.png" alt="Revolt Toast" loading="lazy">
+                        <div class="menu-card-badge">POPULAR</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Revolt Toast</h3>
+                            <span class="menu-price">₹349</span>
+                        </div>
+                        <p>Sourdough loaded with smashed avocado, poached egg, sriracha drizzle, and micro-greens.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Brunch</span>
+                            <span class="tag">Healthy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="food" data-animate="fade-up" data-delay="150">
+                    <div class="menu-card-image">
+                        <img src="images/menu-food.png" alt="Chaos Burger" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Chaos Burger</h3>
+                            <span class="menu-price">₹449</span>
+                        </div>
+                        <p>Double smash patty, truffle aioli, caramelized onions, and melted gruyère on a brioche bun.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Burger</span>
+                            <span class="tag">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="food" data-animate="fade-up" data-delay="200">
+                    <div class="menu-card-image">
+                        <img src="images/menu-food.png" alt="Orbital Pasta" loading="lazy">
+                        <div class="menu-card-badge hot">CHEF'S PICK</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Orbital Pasta</h3>
+                            <span class="menu-price">₹399</span>
+                        </div>
+                        <p>Creamy pesto penne with sun-dried tomatoes, pine nuts, and a parmesan crisp.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Pasta</span>
+                            <span class="tag">Italian</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks Items -->
+                <div class="menu-card" data-category="drinks" data-animate="fade-up" data-delay="100">
+                    <div class="menu-card-image">
+                        <img src="images/menu-coffee.png" alt="Zero-G Matcha" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Zero-G Matcha</h3>
+                            <span class="menu-price">₹279</span>
+                        </div>
+                        <p>Ceremonial grade matcha whisked with oat milk, layered over butterfly pea flower ice.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Matcha</span>
+                            <span class="tag">Unique</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="drinks" data-animate="fade-up" data-delay="150">
+                    <div class="menu-card-image">
+                        <img src="images/menu-coffee.png" alt="Plasma Shake" loading="lazy">
+                        <div class="menu-card-badge">VIRAL</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Plasma Shake</h3>
+                            <span class="menu-price">₹329</span>
+                        </div>
+                        <p>Blueberry, acai, and dragonfruit blended into a color-shifting galaxy smoothie.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Smoothie</span>
+                            <span class="tag">Instagrammable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-card" data-category="desserts" data-animate="fade-up" data-delay="100">
+                    <div class="menu-card-image">
+                        <img src="images/menu-food.png" alt="Dark Matter Brownie" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Dark Matter Brownie</h3>
+                            <span class="menu-price">₹199</span>
+                        </div>
+                        <p>Fudgy Belgian chocolate brownie with molten center, sea salt flakes, and espresso glaze.</p>
+                        <div class="menu-card-tags">
+                            <span class="tag">Chocolate</span>
+                            <span class="tag">Decadent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ANTIGRAVITY EXPERIENCE SECTION ========== -->
+    <section class="antigravity" id="antigravity">
+        <div class="antigravity-bg">
+            <canvas id="antigravityCanvas"></canvas>
+        </div>
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">// 003 — EXPERIENCE</span>
+                <h2 class="section-title">THE ANTIGRAVITY<br><span class="accent">EXPERIENCE</span></h2>
+                <p class="section-desc">Where the laws of physics bend to our will. Step into a world where everything floats.</p>
+            </div>
+
+            <div class="antigravity-showcase">
+                <!-- Floating Elements -->
+                <div class="float-element float-el-1" data-speed="0.03">☕</div>
+                <div class="float-element float-el-2" data-speed="0.05">🍰</div>
+                <div class="float-element float-el-3" data-speed="0.02">🧁</div>
+                <div class="float-element float-el-4" data-speed="0.04">🍪</div>
+                <div class="float-element float-el-5" data-speed="0.06">🥐</div>
+                <div class="float-element float-el-6" data-speed="0.03">🍩</div>
+
+                <div class="antigravity-center" data-animate="zoom-in">
+                    <div class="antigravity-orb">
+                        <div class="orb-ring orb-ring-1"></div>
+                        <div class="orb-ring orb-ring-2"></div>
+                        <div class="orb-ring orb-ring-3"></div>
+                        <div class="orb-core">
+                            <span>ZERO</span>
+                            <span class="orb-core-big">G</span>
+                            <span>ZONE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="antigravity-features">
+                    <div class="ag-feature" data-animate="fade-up" data-delay="100">
+                        <div class="ag-feature-number">01</div>
+                        <h3>Levitating Displays</h3>
+                        <p>Our signature floating presentation style makes every dish a spectacle.</p>
+                    </div>
+                    <div class="ag-feature" data-animate="fade-up" data-delay="200">
+                        <div class="ag-feature-number">02</div>
+                        <h3>Immersive Ambience</h3>
+                        <p>Dynamic lighting and spatial audio that adapts to your mood.</p>
+                    </div>
+                    <div class="ag-feature" data-animate="fade-up" data-delay="300">
+                        <div class="ag-feature-number">03</div>
+                        <h3>Gravity-Free Zones</h3>
+                        <p>Designated areas where our art installations defy all expectations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section class="gallery" id="gallery">
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">// 004 — GALLERY</span>
+                <h2 class="section-title">VISUAL<br><span class="accent">IMPACT</span></h2>
+                <p class="section-desc">Every corner tells a story. Every moment, a frame-worthy masterpiece.</p>
+            </div>
+
+            <div class="gallery-grid" data-animate="fade-up" data-delay="100">
+                <div class="gallery-item gallery-item-large">
+                    <img src="images/hero-bg.png" alt="Urban Cafe futuristic interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">THE SPACE</span>
+                        <h3>Futuristic Interior</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/menu-coffee.png" alt="Signature coffee art" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">CRAFT</span>
+                        <h3>Signature Brews</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/menu-food.png" alt="Gourmet food presentation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">CUISINE</span>
+                        <h3>Gourmet Plates</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item gallery-item-wide">
+                    <img src="images/hero-bg.png" alt="Neon ambience lighting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">AMBIENCE</span>
+                        <h3>Neon Nights</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/menu-coffee.png" alt="Coffee preparation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">PROCESS</span>
+                        <h3>The Art of Brew</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/menu-food.png" alt="Dessert selection" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">SWEET</span>
+                        <h3>Sweet Chaos</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">// 005 — CONTACT</span>
+                <h2 class="section-title">FIND YOUR<br><span class="accent">COORDINATES</span></h2>
+                <p class="section-desc">Lock in your coordinates. Connect with the Urban Cafe universe.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form-wrapper" data-animate="fade-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="contactName" required autocomplete="name">
+                            <label for="contactName">YOUR NAME</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" required autocomplete="email">
+                            <label for="contactEmail">YOUR EMAIL</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="contactPhone" autocomplete="tel">
+                            <label for="contactPhone">PHONE (OPTIONAL)</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" rows="4" required></textarea>
+                            <label for="contactMessage">YOUR MESSAGE</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>TRANSMIT MESSAGE</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                        </button>
+                    </form>
+
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>LOCATION</h4>
+                                <p>42 Nebula Street, Cyber District<br>New Delhi, India — 110001</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>CONNECT</h4>
+                                <p>+91 98765 43210<br>hello@urbancafe.space</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">⏰</div>
+                            <div>
+                                <h4>HOURS</h4>
+                                <p>Mon-Fri: 7AM - 11PM<br>Sat-Sun: 8AM - 12AM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map-wrapper" data-animate="fade-left">
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.078!2d77.2090!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzUwLjAiTiA3N8KwMTInMzIuNCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                            width="100%" height="100%"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Urban Cafe Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">URBAN<span class="accent">CAFE</span></span>
+                    <p>Defying gravity, one cup at a time.<br>The future of café culture is here.</p>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>NAVIGATE</h4>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#antigravity">Experience</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>LEGAL</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>SOCIALS</h4>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter/X">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Urban Cafe. All rights reserved. Built with ⚡ and defiance.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Sitemap</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
